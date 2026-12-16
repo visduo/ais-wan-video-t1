@@ -18,6 +18,7 @@ If the upstream is another New API gateway, choose the New API (60) channel type
 | --- | --- | --- | --- |
 | `happywan` | 480P, 720P, 1080P | 2 to 45 seconds; omitted or `-1` means automatic | adaptive, 21:9, 16:9, 4:3, 1:1, 3:4, 9:16 |
 | `happywan-prime` | 480P, 720P, 1080P | 2 to 45 seconds; omitted or `-1` means automatic | adaptive, 21:9, 16:9, 4:3, 1:1, 3:4, 9:16 |
+| `ais-happywan-video-test` | 480P, 720P, 1080P | 2 to 45 seconds; omitted or `-1` means automatic | adaptive, 21:9, 16:9, 4:3, 1:1, 3:4, 9:16 |
 
 ## Endpoints
 
@@ -57,7 +58,7 @@ Use `reference_task_type` to choose `auto`, `reference`, `edit`, or `extend`. `e
 
 ## Limits
 
-- `model` is required and must be `happywan` or `happywan-prime`.
+- `model` is required and must be `happywan`, `happywan-prime`, or `ais-happywan-video-test`.
 - A request needs `input.prompt` or at least one `input.media` entry.
 - Media must be HTTP(S), OSS, or data URLs. Reference videos do not support data URLs.
 - At most 70 media items are accepted: 1 first frame, 1 last frame, 50 reference images, 10 reference videos, and 10 reference audio files.

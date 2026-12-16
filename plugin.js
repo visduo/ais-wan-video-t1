@@ -15,6 +15,14 @@ const WAN_MODELS = {
         ratios: ["adaptive", "21:9", "16:9", "4:3", "1:1", "3:4", "9:16"],
         referenceTaskTypes: ["auto", "reference", "edit", "extend"],
     },
+    "ais-happywan-video-test": {
+        resolutions: ["480P", "720P", "1080P"],
+        defaultResolution: "1080P",
+        maxDuration: 45,
+        defaultDuration: -1,
+        ratios: ["adaptive", "21:9", "16:9", "4:3", "1:1", "3:4", "9:16"],
+        referenceTaskTypes: ["auto", "reference", "edit", "extend"],
+    },
 };
 
 const WAN_DURATION_MIN = 2;
@@ -58,7 +66,7 @@ export const meta = {
         en: "EchoStack HappyWan video generation T1",
         zh: "EchoStack HappyWan 视频生成 T1",
     },
-    version: "1.0.0",
+    version: "1.0.1",
     author: {
         name: "多栈科技",
     },
@@ -66,6 +74,7 @@ export const meta = {
     models: [
         "happywan",
         "happywan-prime",
+        "ais-happywan-video-test",
     ],
     fetchMode: "per_task",
     upstreams: [
@@ -151,6 +160,7 @@ export const meta = {
             models: [
                 "happywan",
                 "happywan-prime",
+                "ais-happywan-video-test",
             ],
             schema: {
                 seconds: {
@@ -235,6 +245,7 @@ export const meta = {
             models: [
                 "happywan",
                 "happywan-prime",
+                "ais-happywan-video-test",
             ],
         },
         {
@@ -255,6 +266,7 @@ export const meta = {
             models: [
                 "happywan",
                 "happywan-prime",
+                "ais-happywan-video-test",
             ],
         },
         {
@@ -262,6 +274,7 @@ export const meta = {
             models: [
                 "happywan",
                 "happywan-prime",
+                "ais-happywan-video-test",
             ],
         },
     ],

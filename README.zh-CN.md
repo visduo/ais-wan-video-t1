@@ -17,6 +17,7 @@ locale: zh-CN
 | --- | --- | --- | --- |
 | `happywan` | 480P、720P、1080P | 2 至 45 秒；省略或 `-1` 表示自动 | adaptive、21:9、16:9、4:3、1:1、3:4、9:16 |
 | `happywan-prime` | 480P、720P、1080P | 2 至 45 秒；省略或 `-1` 表示自动 | adaptive、21:9、16:9、4:3、1:1、3:4、9:16 |
+| `ais-happywan-video-test` | 480P、720P、1080P | 2 至 45 秒；省略或 `-1` 表示自动 | adaptive、21:9、16:9、4:3、1:1、3:4、9:16 |
 
 ## 接口
 
@@ -56,7 +57,7 @@ locale: zh-CN
 
 ## 限制
 
-- `model` 必填，且必须是 `happywan` 或 `happywan-prime`。
+- `model` 必填，且必须是 `happywan`、`happywan-prime` 或 `ais-happywan-video-test`。
 - 请求必须包含 `input.prompt` 或至少一个 `input.media` 项。
 - 素材必须是 HTTP(S)、OSS 或 data URL，参考视频不支持 data URL。
 - 素材总数最多 70 个：首帧 1 个、尾帧 1 个、参考图 50 个、参考视频 10 个、参考音频 10 个。
